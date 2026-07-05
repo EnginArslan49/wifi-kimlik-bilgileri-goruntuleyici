@@ -87,7 +87,7 @@ Herhangi bir kaba kuvvet (Brute Force), parola kırma veya ağ saldırısı ger�
 # Dosyalar
 
 ```
-WiFiKimlikBilgileri.exe
+Engin_WIFI_Key.exe
 README.md
 ```
 
